@@ -1,19 +1,95 @@
-# JTGeats – Frontend Assignment
+# JTGeats
 
-A pixel-perfect static website for a home-cooked food delivery service, built with vanilla HTML5, CSS3, and JavaScript.
+A pixel-perfect, component-based frontend for a home-cooked food delivery service, built with pure HTML5, CSS3, and Vanilla JavaScript as part of the Josh Technology Group (JTG) Frontend Assignment.
+
+---
+
+## Links
+
+| | |
+|---|---|
+| Live Site | [pratham2313014-akgec-ac-in.vercel.app](https://pratham2313014-akgec-ac-in.vercel.app/) |
+| GitHub | [github.com/PrathamShukla04/pratham2313014-akgec.ac.in](https://github.com/PrathamShukla04/pratham2313014-akgec.ac.in) |
+
+---
+
+## Features
+
+**Component Architecture**
+Each section is a separate HTML file dynamically injected via `fetch()`, keeping the codebase modular and maintainable.
+
+**Interactive Carousel**
+Previous/Next buttons, auto-slide every 5 seconds, dot indicators, keyboard arrow support, and drag/swipe on touch devices.
+
+**Quantity Counter**
+The Add button on carousel cards transforms into an inline `− qty +` counter with live updates.
+
+**Modal**
+Opens on CTA click, dismisses on overlay click or Escape key, with full focus trapping for accessibility.
+
+**Video Section**
+Custom play button overlaid on the thumbnail — auto-hides when video is playing.
+
+**Responsive Design**
+Optimized across 1440px, 1024px, 768px, and 480px breakpoints.
+
+**Cross-Browser Support**
+Tested on Chrome, Firefox, and Safari (latest versions).
+
+---
+
+## Sections
+
+| Section | Description |
+|---|---|
+| Header | Sticky nav with logo, links, search and cart icons |
+| Hero | Full-width banner with search bar |
+| Home Kitchen | 4-column dish card grid with discount badges |
+| Popular Items | Auto-sliding carousel with quantity counter |
+| Video Section | Embedded video with custom play/pause button |
+| Contact | Form with name, email, and message fields |
+| Footer | Nav links, social icons, copyright |
+| Modal | Request a Dish overlay form |
+
+---
+
+## Pixel-Perfect Implementation
+
+UI matched against the Figma design using the [PerfectPixel](https://www.welldonecode.com/perfectpixel/) Chrome extension.
+
+```
+Scale:    1.0
+X Offset: 0
+Y Offset: 0
+Viewport: 1440px
+```
+
+---
 
 ## Tech Stack
 
-- HTML5 (semantic tags)
-- CSS3 (custom properties, flexbox, grid)
-- Vanilla JavaScript (ES6+)
-- Google Fonts – Open Sans, Squada One
+- HTML5 — semantic elements throughout
+- CSS3 — custom properties, flexbox, grid
+- Vanilla JavaScript — ES6+
+- Google Fonts — Open Sans, Squada One
+
+### Constraints
+
+Built strictly within assignment requirements:
+
+- No React, Angular, or Vue
+- No Bootstrap, Tailwind, or any CSS framework
+- No JavaScript libraries
+- Pure HTML5, CSS3, and Vanilla JS only
+
+---
 
 ## Project Structure
 
 ```
+JTGeats/
+│
 ├── index.html
-├── README.md
 │
 ├── components/
 │   ├── header.html
@@ -26,7 +102,7 @@ A pixel-perfect static website for a home-cooked food delivery service, built wi
 │   └── modal.html
 │
 ├── css/
-│   ├── global.css          # CSS variables, reset, typography
+│   ├── global.css
 │   ├── header.css
 │   ├── hero.css
 │   ├── home-kitchen.css
@@ -37,63 +113,32 @@ A pixel-perfect static website for a home-cooked food delivery service, built wi
 │   └── modal.css
 │
 ├── js/
-│   ├── script.js           # Component loader, contact form
-│   ├── carousel.js         # Carousel + quantity counter
-│   ├── modal.js            # Modal open/close
-│   └── video.js            # Video play/pause toggle
+│   ├── script.js
+│   ├── carousel.js
+│   ├── modal.js
+│   └── video.js
 │
 └── assets/
-    ├── icons/              # PNG icons (cart, search, arrows, etc.)
-    ├── images/             # Food and illustration images
-    └── videos/             # cooking.mp4
+    ├── icons/
+    ├── images/
+    └── videos/
 ```
 
-## Sections
+---
 
-- **Header** – Sticky nav with logo, links, search and cart icons
-- **Hero** – Full-width banner with search bar
-- **Home Kitchen** – 4-column dish card grid with discount badges
-- **Popular Items** – Auto-sliding carousel with quantity counter and dots
-- **Video Section** – Embedded video with custom play button
-- **Contact** – Form with name, email, message fields
-- **Footer** – Nav links, social icons, copyright
-- **Modal** – Request a Dish overlay form
+## Running Locally
 
-## Features
+No build process required.
 
-- Component-based architecture via `fetch()` – each section is a separate HTML file injected at runtime
-- Working carousel with prev/next buttons, dot indicators, auto-slide (5s), keyboard arrow support, and drag/swipe
-- Quantity counter on carousel cards – add button toggles to −qty+ control
-- Arrow hover swap (light ↔ dark icon) on carousel buttons
-- Modal with keyboard (`Escape`) and overlay-click dismiss, focus trap on open
-- Video play/pause with custom button, hides on play
-- Cross-browser compatible – Chrome, Firefox, Safari
-- Pixel-perfect at 1440px viewport (matched using PerfectPixel at `scale(0, 0, 1.0)`)
-- Responsive layout down to 480px
+```bash
+git clone https://github.com/PrathamShukla04/pratham2313014-akgec.ac.in.git
+```
 
-## Pixel-Perfect Workflow
+Open `index.html` in any modern browser, or use VS Code Live Server.
 
-Pixel-perfect matching was done using the [PerfectPixel](https://www.welldonecode.com/perfectpixel/) browser extension with the overlay configured at `scale(0, 0, 1.0)` — meaning no X/Y offset and 1:1 scale — to align the design overlay directly on top of the 1440px viewport.
-
-## Getting Started
-
-No build step required. Open `index.html` directly in any modern browser.
-
-
-
-## Live Demo & Repository
-
-| | Link |
-|---|---|
-| **Live Site** | [https://pratham2313014-akgec-ac-in.vercel.app/](https://https://pratham2313014-akgec-ac-in.vercel.app/) |
-| **GitHub Repo** | [github.com/PrathamShukla04/pratham2313014-akgec.ac.in](https://github.com/PrathamShukla04/pratham2313014-akgec.ac.in) |
-
-
-
-## Browser Support
-
-Chrome, Firefox, Safari (latest versions)
+---
 
 ## Author
 
+Pratham Shukla
 pratham2313014@akgec.ac.in
