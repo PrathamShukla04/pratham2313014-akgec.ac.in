@@ -91,8 +91,8 @@ cd JTGeats && open index.html
 
 | | Link |
 |---|---|
-| **Live Site** | [your-deployed-url.vercel.app](https://your-deployed-url.vercel.app) |
-| **GitHub Repo** | [github.com/YOUR_USERNAME/JTGeats](https://github.com/YOUR_USERNAME/JTGeats) |
+| **Live Site** | [https://pratham2313014-akgec-ac-in.vercel.app/](https://https://pratham2313014-akgec-ac-in.vercel.app/) |
+| **GitHub Repo** | [github.com/PrathamShukla04/pratham2313014-akgec.ac.in](https://github.com/PrathamShukla04/pratham2313014-akgec.ac.in) |
 
 > Replace the placeholder links above with your actual deployed URL and GitHub repo URL.
 
