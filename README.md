@@ -79,13 +79,7 @@ Pixel-perfect matching was done using the [PerfectPixel](https://www.welldonecod
 
 No build step required. Open `index.html` directly in any modern browser.
 
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/JTGeats.git
 
-# Open in browser
-cd JTGeats && open index.html
-```
 
 ## Live Demo & Repository
 
@@ -94,7 +88,7 @@ cd JTGeats && open index.html
 | **Live Site** | [https://pratham2313014-akgec-ac-in.vercel.app/](https://https://pratham2313014-akgec-ac-in.vercel.app/) |
 | **GitHub Repo** | [github.com/PrathamShukla04/pratham2313014-akgec.ac.in](https://github.com/PrathamShukla04/pratham2313014-akgec.ac.in) |
 
-> Replace the placeholder links above with your actual deployed URL and GitHub repo URL.
+
 
 ## Browser Support
 
